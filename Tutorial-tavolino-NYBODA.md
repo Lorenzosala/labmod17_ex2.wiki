@@ -12,11 +12,11 @@ dopodichè ho lavorato sugli altri componenti, creandone sempre uno e poi copian
 
 ad esempio per la realizzazione della gamba, sono partito con la creazione di un box, dove con l'aggiunta di loop ho estruso la parte superiore che si andrà ad inserire nella struttura d'appoggio
 
-https://github.com/Lorenzosala/labmod17_ex2/blob/master/img/tutorial/5.png
+![](https://github.com/Lorenzosala/labmod17_ex2/blob/master/img/tutorial/5.png)
 
 successivamente ho realizzato il foro sull'estremità superiore dove poi si andrà ad inserire la vite usando il comando chamfer creando un ottagono che poi ho estruso verso l'interno della figura.
 
-https://github.com/Lorenzosala/labmod17_ex2/blob/master/img/tutorial/6.png
+![](https://github.com/Lorenzosala/labmod17_ex2/blob/master/img/tutorial/6.png)
 
 infine per il piedino ho optato per creare un nuovo box e attraverso il comando attach l'ho unito al resto della gamba.
 
